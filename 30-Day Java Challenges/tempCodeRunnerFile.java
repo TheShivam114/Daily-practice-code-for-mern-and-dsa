@@ -1,1 +1,1 @@
-MajorityElement
+MedianOfTwoSortedArrays
