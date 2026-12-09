@@ -43,7 +43,6 @@ public class MedianOfTwoSortedArrays {
 
         int m = nums1.length;
         int n = nums2.length;
-
         int low = 0;
         int high = m;
 
